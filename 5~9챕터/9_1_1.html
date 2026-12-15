@@ -2,12 +2,12 @@
     <head>
         <link href="9_1_3.css" rel="stylesheet">
         <link href="https://pro.fontawesome.com/releases/v5.15.4/css/all.css" rel="stylesheet"/>
+        <script src="script.js"></script>
     </head>
     <body>
         <script>
             console.log("test")
-            alert("오늘 어떄?")
-        </SCRIPT>
+        </script>
         <div id="top">
            <img src="image/logo.png"/>
            <input type="search" value="검색"/>
@@ -23,20 +23,21 @@
                  <img class="circle_pic" src="image/profile.png"/>
              </div>
              <div id="profile_info">
-                 <div id="id">half_bottle
-                 <i class="fas fa-cog"></i>
+                 <div id="id">
+                    <span>sunnylee</span>
+                    <i class="fas fa-cog"></i>
                  </div>
                  <button>프로필 편집</button>
              </div>
         </div>  
        <div>
          <p>
-           <strong>반병현(Byunghyun Ban)</strong><br/>
-           저자
+           <strong id="userInfo">sunnylee(sunnylee)</strong><br/>
+           <span id="summary">화가</span>
          </p>
-         <p>
-           <a href="http://need1eworm.github.io">
-           needleworm.github io</a>
+         <p id="profileDetail">
+           <a href="http://sunnylee.github.io">
+           sunnylee.github.io</a>
          </p>  
        </div>
     <div id="highlight_area"> 
